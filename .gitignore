@@ -1,0 +1,94 @@
+ 
+# ================
+# .NET / Backend
+# ================
+
+## Build output
+**/bin/
+**/obj/
+**/out/
+**/publish/
+
+## Visual Studio
+**/.vs/
+**/.vscode/
+**/*.user
+**/*.suo
+**/*.sln.docstates
+
+## User-specific files
+**/*.rsuser
+**/*.csproj.user
+**/*.vbproj.user
+
+## Rider
+**/.idea/
+**/*.sln.iml
+
+## Database files
+**/*.mdf
+**/*.ldf
+**/*.db
+**/*.db-shm
+**/*.db-wal
+
+## Logs
+**/logs/
+**/*.log
+**/serilog*.txt
+
+## Configuration files containing secrets
+**/appsettings.Development.json
+**/appsettings.Production.json
+**/secrets.json
+
+## Test results
+**/TestResults/
+**/*.coverage
+**/*.trx
+
+# ================
+# React / Frontend
+# ================
+
+## Dependencies
+frontend/task-management-ui/node_modules/
+frontend/task-management-ui/.pnp/
+frontend/task-management-ui/.pnp.js
+
+## Build output
+frontend/task-management-ui/build/
+frontend/task-management-ui/dist/
+frontend/task-management-ui/.next/
+
+## Environment variables
+frontend/task-management-ui/.env
+frontend/task-management-ui/.env.local
+frontend/task-management-ui/.env.development.local
+frontend/task-management-ui/.env.test.local
+frontend/task-management-ui/.env.production.local
+
+## Package manager
+frontend/task-management-ui/package-lock.json
+frontend/task-management-ui/yarn.lock
+frontend/task-management-ui/pnpm-lock.yaml
+
+## IDE
+frontend/task-management-ui/.vscode/
+frontend/task-management-ui/.idea/
+
+# ================
+# OS / System
+# ================
+
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# ================
+# SonarQube
+# ================
+
+.sonarqube/
+sonar-project.properties
